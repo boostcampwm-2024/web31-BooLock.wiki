@@ -1,6 +1,8 @@
 ## 🎉 환영합니다!
 BooLock Wiki에 방문해 주셔서 감사합니다 :) <br/>
-이곳은 저희 팀의 개발 과정 및 결과물을 좀 더 세세히 볼 수 있습니다! <br/>
+이곳은 초기 버전의 개발 과정 및 결과물을 좀 더 세세히 볼 수 있습니다! <br/>
+
+릴리즈 버전으로 관리하고 있는 리팩토링 버전의 [Github](https://github.com/boostcampwm-2024/refactor-web31-BooLock)와 [Wiki](https://github.com/boostcampwm-2024/refactor-web31-BooLock/wiki)는 해당 링크를 확인해 주세요 :)
 
 **Enjoy !**
 
